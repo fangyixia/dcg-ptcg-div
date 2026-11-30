@@ -1,23 +1,9 @@
 {
-  "updatedAt": "2026-11-29T14:37:43.346488+00:00",
+  "updatedAt": "2026-11-30T17:31:31.903019+00:00",
   "source": "https://championships.pokemon.com/en-us/events?status=upcoming",
   "api": "https://championships.pokemon.com/api/events.json?locale=en-us",
-  "count": 25,
+  "count": 24,
   "events": [
-    {
-      "name": "2027 Stuttgart 寶可夢區域錦標賽",
-      "nameEn": "2027 Stuttgart Pokémon Regional Championships",
-      "date": "11 月 28－29",
-      "dateEn": "Nov. 28–29",
-      "type": "區域／特別錦標賽",
-      "typeKey": "regional",
-      "location": "Stuttgart, Germany",
-      "region": "歐洲",
-      "regionKey": "europe",
-      "year": "2027",
-      "url": "https://championships.pokemon.com/en-us/events/regionals/2027/stuttgart",
-      "streaming": true
-    },
     {
       "name": "2027 Las Vegas 寶可夢區域錦標賽",
       "nameEn": "2027 Las Vegas Pokémon Regional Championships",
