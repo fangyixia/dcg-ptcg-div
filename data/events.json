@@ -1,23 +1,9 @@
 {
-  "updatedAt": "2026-12-06T14:45:16.924628+00:00",
+  "updatedAt": "2026-12-07T17:39:36.317224+00:00",
   "source": "https://championships.pokemon.com/en-us/events?status=upcoming",
   "api": "https://championships.pokemon.com/api/events.json?locale=en-us",
-  "count": 24,
+  "count": 23,
   "events": [
-    {
-      "name": "2027 Las Vegas 寶可夢區域錦標賽",
-      "nameEn": "2027 Las Vegas Pokémon Regional Championships",
-      "date": "12 月 4－6",
-      "dateEn": "Dec. 4–6",
-      "type": "區域／特別錦標賽",
-      "typeKey": "regional",
-      "location": "Las Vegas, NV",
-      "region": "北美",
-      "regionKey": "northamerica",
-      "year": "2027",
-      "url": "https://championships.pokemon.com/en-us/events/regionals/2027/las-vegas",
-      "streaming": true
-    },
     {
       "name": "2027 Atlanta 寶可夢區域錦標賽",
       "nameEn": "2027 Atlanta Pokémon Regional Championships",
